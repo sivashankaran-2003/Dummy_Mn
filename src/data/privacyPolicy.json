@@ -1,0 +1,34 @@
+{
+  "title": "Privacy Policy",
+  "lastUpdated": "October 6, 2025",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "content": "At MN Jewel Park, we value your privacy and are committed to protecting your personal information."
+    },
+    {
+      "heading": "Information We Collect",
+      "content": "We may collect personal information such as name, email, phone number, and payment details when you make a purchase."
+    },
+    {
+      "heading": "How We Use Your Information",
+      "content": "Your information is used to process orders, provide customer support, and improve our services."
+    },
+    {
+      "heading": "Data Security",
+      "content": "We implement appropriate security measures to protect your data from unauthorized access."
+    },
+    {
+      "heading": "Third-Party Services",
+      "content": "We may share your data with trusted third-party services to fulfill orders and process payments."
+    },
+    {
+      "heading": "Your Rights",
+      "content": "You can request access to, correction of, or deletion of your personal data by contacting us."
+    },
+    {
+      "heading": "Changes to This Policy",
+      "content": "We may update this Privacy Policy periodically. The last update date will always be displayed at the top."
+    }
+  ]
+}
